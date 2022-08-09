@@ -1,5 +1,5 @@
-#Studieteknik
+# Studieteknik
 
-###Målpind : Se Målpind
+### Målpind : [Se Målpind]()
 
-###Markdown : Tutorial
+### Markdown : [Tutorial](https://www.markdowntutorial.com/)
