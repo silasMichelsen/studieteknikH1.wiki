@@ -4,6 +4,8 @@
 
 ### Markdown : [Tutorial](https://www.markdowntutorial.com/)
 
+### Burndown : [Chart](https://github.com/users/silasMichelsen/projects/1)
+
 ### Dag 3 - Udviklingsmodeller
 * Scenarie 1
   * >Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet.
