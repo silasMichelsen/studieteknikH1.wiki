@@ -7,7 +7,8 @@
 ### Dag 3 - Udviklingsmodeller
 * Scenarie 1
   * >Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet.
-  * Her ville det give mening med en Agile model, da der så hurtigt kan implementeres nye features som behovet opstår
+  * Her ville det give mening med en Agile model, da der så hurtigt kan implementeres nye features som behovet opstår. Men man kan også 
+    argumentere for at det er unødvendigt med Agile når der kun er en enkelt udvilker der arbejdet på projektet
 
 
 * Scenarie 2
