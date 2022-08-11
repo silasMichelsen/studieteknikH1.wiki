@@ -9,3 +9,6 @@
 ### Dag 3
 * [Udviklingsmodeller](https://github.com/silasMichelsen/studieteknikH1/wiki/Dag-3---Udviklingsmodeller)
 
+### Dag 4 - Use case 
+* [Usecase image](https://github.com/silasMichelsen/studieteknikH1/wiki/Dag--4---Use-case)
+
