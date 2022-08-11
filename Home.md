@@ -12,3 +12,6 @@
 ### Dag 4 - Use case 
 * [Usecase image](https://github.com/silasMichelsen/studieteknikH1/wiki/Dag--4---Use-case)
 
+### Dag 4 - Design
+* [Design Image]()
+
