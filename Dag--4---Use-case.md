@@ -1,0 +1,1 @@
+![use case](https://github.com/silasMichelsen/studieteknikH1/blob/main/UseCase%20Dag%204.png)
