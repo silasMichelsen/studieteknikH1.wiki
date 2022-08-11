@@ -1,0 +1,8 @@
+![](https://github.com/silasMichelsen/studieteknikH1/blob/main/1.PNG)
+![](https://github.com/silasMichelsen/studieteknikH1/blob/main/2.PNG)
+![](https://github.com/silasMichelsen/studieteknikH1/blob/main/3.PNG)
+![](https://github.com/silasMichelsen/studieteknikH1/blob/main/4.PNG)
+![](https://github.com/silasMichelsen/studieteknikH1/blob/main/5.PNG)
+![](https://github.com/silasMichelsen/studieteknikH1/blob/main/6.PNG)
+![](https://github.com/silasMichelsen/studieteknikH1/blob/main/6.2.PNG)
+![](https://github.com/silasMichelsen/studieteknikH1/blob/main/7.PNG)
